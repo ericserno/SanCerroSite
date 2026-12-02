@@ -72,24 +72,6 @@ export const categoryMeta: Record<
 
 export const posts: Post[] = [
   {
-    slug: "san-cerro-turkey-trot-2026",
-    title: "San Cerro Turkey Trot 2026",
-    date: "2026-11-26",
-    category: "events",
-    categoryLabel: "Events",
-    excerpt:
-      "Thanksgiving morning 5K — run, walk, bike, or scoot. Arrive by 8:00; race at 8:30. Bring a canned good for the Food Bank.",
-    image: "/images/turkey-trot-2026.jpg",
-    featured: true,
-    featuredOrder: 1,
-    body: [
-      "Come join us for the 2026 San Cerro Turkey Trot — a neighborhood 5K run, walk, bike, or scoot on Thanksgiving morning.",
-      "The course starts and ends on the corner of Wandermere Drive and Belle Glade Avenue. Arrive by 8:00; the race begins at 8:30.",
-      "Prizes for fastest man, woman, stroller, girl, boy (under 12), and best dressed.",
-      "Bring a canned good to donate — human or pet food. The food drive benefits the San Diego Food Bank. Run now, gobble later.",
-    ],
-  },
-  {
     slug: "christmas-on-mt-helix-2026",
     title: "Christmas on Mt. Helix",
     date: "2026-12-05",
@@ -99,11 +81,60 @@ export const posts: Post[] = [
       "Free Dec 5 holiday afternoon at Mt. Helix Park — market, crafts, Santa photos, and caroling.",
     image: "/images/hills.jpg",
     featured: true,
-    featuredOrder: 2,
+    featuredOrder: 1,
     body: [
       "Christmas on Mt. Helix returns Saturday, December 5, 2026, from 3–8pm at Mt. Helix Park (4901 Mt. Helix Dr, La Mesa).",
       "Expect a Christmas market, food, hot chocolate, kids’ crafts, Santa photos, and caroling. General parking is at Grossmont High School’s lower lot, 1100 Murray Dr, with shuttles to the peak.",
       "More info: https://www.mthelixpark.org/christmas",
+    ],
+  },
+  {
+    slug: "westwind-brass-mission-trails-2026",
+    title: "Westwind Brass at Mission Trails",
+    date: "2026-12-05",
+    category: "events",
+    categoryLabel: "Events",
+    excerpt:
+      "Free Saturday concert at the Visitor Center amphitheater, with the Patrick Henry High School band.",
+    image: "/images/cowles-mountain.jpg",
+    featured: true,
+    featuredOrder: 2,
+    body: [
+      "Concerts in the Park closes the year Saturday, December 5, 2026, from 2:00–3:30pm with Westwind Brass and musicians from Patrick Henry High School.",
+      "The park calendar places the concert in the outdoor amphitheater at the Mission Trails Visitor Center, 1 Father Junipero Serra Trail, San Diego 92119. The city event page lists the same address. It is free.",
+      "More info: https://www.sandiego.gov/event/concerts-park-mission-trails-regional-park-1",
+    ],
+  },
+  {
+    slug: "merry-and-bright-fest-2026",
+    title: "Merry & Bright Fest at San Carlos",
+    date: "2026-12-11",
+    category: "events",
+    categoryLabel: "Events",
+    excerpt:
+      "Free Friday holiday party at the San Carlos Recreation Center — crafts and a special guest, 5–7pm.",
+    image: "/images/recreation-thumb.jpg",
+    featured: true,
+    featuredOrder: 3,
+    body: [
+      "San Carlos Recreation Center hosts Merry & Bright Fest on Friday, December 11, 2026, from 5:00–7:00pm.",
+      "It is a free indoor holiday celebration for the whole family, with holiday crafts and a visit from a special guest. The center is at 6445 Lake Badin Ave, San Diego 92119. Call (619) 527-3443.",
+      "More info: https://www.sandiego.gov/event/merry-bright-fest-san-carlos-recreation-center",
+    ],
+  },
+  {
+    slug: "allied-gardens-cookie-decorating-2026",
+    title: "Cookie Decorating Party at Allied Gardens",
+    date: "2026-12-19",
+    category: "events",
+    categoryLabel: "Events",
+    excerpt:
+      "Saturday morning at Allied Gardens Rec: cookies, jumpers, face painters, a DJ, and a photobooth.",
+    image: "/images/community-thumb.jpg",
+    body: [
+      "Allied Gardens Recreation Center holds a Cookie Decorating Party on Saturday, December 19, 2026, from 10:00am to noon.",
+      "The rec center page and the December flyer list cookie decorating, jumpers, face painters, a DJ, and a photobooth. The center is at 5155 Greenbrier Ave, San Diego 92120.",
+      "More info: https://www.sandiego.gov/park-and-recreation/centers/recctr/allied",
     ],
   },
   {
@@ -113,12 +144,10 @@ export const posts: Post[] = [
     category: "food-and-drink",
     categoryLabel: "Food & Drink",
     excerpt:
-      "The Aromi team turns the former Sobremesa space into a Sicilian trattoria — pastas, pinsas, and a kids’ play room. Opens Nov 27.",
+      "The Aromi team turned the former Sobremesa space into a Sicilian trattoria — pastas, pinsas, and a kids’ play room. Opened Nov 27.",
     image: "/images/trattoria-ciccio.jpg",
-    featured: true,
-    featuredOrder: 3,
     body: [
-      "Trattoria Ciccio opens Friday, November 27, 2026 at 8622 Lake Murray Boulevard in San Carlos — the 5,000-square-foot space that previously housed Sobremesa.",
+      "Trattoria Ciccio opened Friday, November 27, 2026 at 8622 Lake Murray Boulevard in San Carlos — the 5,000-square-foot space that previously housed Sobremesa.",
       "Andrea Carbonaro and family partners (including co-owner/chef Francesco “Ciccio” Mancino) are the team behind Aromi Italian Cuisine and Trattoria da Sofia. The remodel leans classic trattoria: red-and-white striped awnings, olive accents, and a fountain in the dining room.",
       "Expect comforting pastas (spicy vodka, gnocchi cacio e pepe, braised beef ragù lasagna), shareables like stuffed zucchini blossoms, Roman-style pinsa flatbreads, and heartier plates such as brasato. There’s a dedicated kids’ play area so families can settle in.",
       "Initial hours: 3–9:30pm daily, with happy hour 3–5pm Sunday–Thursday (subject to change). Coverage: https://sandiegomagazine.com/food-drink/sobremesa-closes-making-way-for-a-new-italian-restaurant-in-san-diego/",
@@ -151,7 +180,7 @@ export const posts: Post[] = [
     body: [
       "The Navajo Community Planning Group advises the City of San Diego on land-use items for Allied Gardens, Del Cerro, Grantville, and San Carlos.",
       "Meetings are the second Thursday of the month, 6:30–8:30pm, in the Flood Church Community Room at 4772 Alvarado Canyon Road, San Diego 92120. August and December are dark unless a special meeting is called.",
-      "The November 12, 2026 meeting has already been held. Check navajoplanners.org or the city planning page for the next agenda: https://www.sandiego.gov/planning/community-plans/navajo/planning-group",
+      "The November 12, 2026 meeting has already been held. December is a dark month. The next regular meeting is Thursday, January 14, 2027, 6:30–8:30pm. Check the city planning page for the agenda: https://www.sandiego.gov/planning/community-plans/navajo/planning-group",
     ],
   },
   {
