@@ -15,7 +15,7 @@ export const places: Place[] = [
     kind: "restaurant",
     address: "8622 Lake Murray Blvd, San Diego, CA 92119",
     blurb:
-      "Sicilian trattoria from the Aromi / Trattoria da Sofia team in the former Sobremesa space — pastas, pinsas, and a kids’ play area. Opens November 27, 2026.",
+      "Sicilian trattoria from the Aromi / Trattoria da Sofia team in the former Sobremesa space — pastas, pinsas, and a kids’ play area. Opened November 27, 2026.",
     href: "https://sandiegomagazine.com/food-drink/sobremesa-closes-making-way-for-a-new-italian-restaurant-in-san-diego/",
     opened: "2026-11-27",
     status: "new",
