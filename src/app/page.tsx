@@ -71,7 +71,7 @@ export default function HomePage() {
           <div className="section-head reveal">
             <h2>What neighbors are talking about</h2>
             <p>
-              Thanksgiving Turkey Trot, Christmas on Mt. Helix, and Trattoria Ciccio.
+              Merry & Bright Fest, Holiday in the Village, and Trattoria Ciccio.
             </p>
           </div>
           <div className="featured-grid">
