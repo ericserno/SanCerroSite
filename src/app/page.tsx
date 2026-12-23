@@ -71,7 +71,8 @@ export default function HomePage() {
           <div className="section-head reveal">
             <h2>What neighbors are talking about</h2>
             <p>
-              Thanksgiving Turkey Trot, Christmas on Mt. Helix, and Trattoria Ciccio.
+              Christmas Eve planting at Mission Trails, Stars on New Year’s Day,
+              and the San Carlos Friends book sale.
             </p>
           </div>
           <div className="featured-grid">
